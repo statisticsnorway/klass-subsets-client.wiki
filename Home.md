@@ -1,1 +1,1 @@
-Welcome to the klass-subsets-web wiki!
+In order to set up an environment for implementing changes to Subsets schema in LDS config, please set up local environment as descibed here https://github.com/statisticsnorway/gsim-raml-schema.wiki.git
